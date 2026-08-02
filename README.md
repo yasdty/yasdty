@@ -1,21 +1,18 @@
-# Hi, I'm yasdty 👋
+👋 Hi, I'm Yas.
 
-Software Engineer focused on AI Agents, Game Development and Cloud Architecture.
+Software Engineer building AI-powered applications.
 
-## Current Project
+🚀 Current Project
+Aether – An AI Agent Platform built on AWS Bedrock.
 
-🚀 Aether
-An AI Agent Platform powered by AWS Bedrock.
+## Interests
+- AI Agents
+- LLM Engineering
+- Cloud Architecture
+- Game Development
 
 ## Tech Stack
-
-- TypeScript
-- React
-- Node.js
-- AWS
-- Bedrock
-- Unity
-- Three.js
+TypeScript / React / Node.js / AWS / Bedrock / Unity
 
 Always building.
 Always learning.
